@@ -1,1 +1,1 @@
-Welcome to the raisimLib wiki!
+Welcome to the RMA wiki!
